@@ -82,14 +82,7 @@ Application Extension log :  this log is stored in LISA folder.
 
 <a name="expect"></a>
 # What results can you expect?
-New links will be created.
-
-<a name="links"></a>
-## List of links between custom objects
-| link type       | Caller type     | Callee type     | Comment                                                         | 
-| ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| None            | None            |  None           |  None                                                           |
-|  None           |  None           |  None           |  None                                                           |
+No linking between the objects
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
