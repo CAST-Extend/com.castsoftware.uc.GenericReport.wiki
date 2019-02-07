@@ -28,17 +28,21 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This extension will create the Generic object only which is based on the filename.
+This extension will create the Generic object only which is based on the filename.    
+This trick is used for Function Point count use case in specific cases.    
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your application contains .rpt,.xdmz, .eex, .rdf,.xls,.html(application specific),.wid,.rptconfig,.rptdesign,.txt,.csv(application specific),.asl and .rdl source code.    
+When your application contains source code with any of following file extensions:    
+.rpt, .xdmz, .eex, .rdf, .xls, .html(application specific),    
+.wid, .rptconfig, .rptdesign, .txt, .csv(application specific),    
+.asl and .rdl        
 
 
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with AIP versions 8.XXX.
+This extension is compatible with AIP versions 8.2.3 and above.
 
 <a name="SupportedDBMS"></a>
 # Supported DBMS servers
@@ -70,7 +74,7 @@ none.
 ## Analysis processing
 
 Analysis will be conducted as follow:       
-At End of analysis will create the Generic object only which is based on the filename.
+At End of analysis this extension will create the Generic object only, which is based on the filename.
 
 <a name="Checks"></a>
 ## Checks to be performed upon analysis
