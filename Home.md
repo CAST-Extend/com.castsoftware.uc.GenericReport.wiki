@@ -32,7 +32,7 @@ This extension will create the Generic object only which is based on the filenam
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your application contains .rpt,.xdmz, .eex, .rdf,.xls,.html,.wid,.rptconfig,.rptdesign,.txt,.csv,.asl and .rdl source code.    
+When your application contains .rpt,.xdmz, .eex, .rdf,.xls,.html(application specific),.wid,.rptconfig,.rptdesign,.txt,.csv(application specific),.asl and .rdl source code.    
 
 
 <a name="AIPcompatibility"></a>
@@ -47,7 +47,7 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 | CAST AIP release       | CSS2 and 3 | Oracle | Microsoft |
 | -----------------------|:----:|:------:|:--------: |
-| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)    | 
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |   
 
 
 <a name="Configuration"></a>
@@ -110,8 +110,8 @@ No linking between the objects
 ## Version 1.0.0 Release Notes
 * Initial version
 
-## Version 1.1.0 Release Notes
-future version placeholder
+## Version 1.0.1 Release Notes
+
 
 
 
