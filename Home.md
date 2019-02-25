@@ -24,6 +24,7 @@ The extension is published under GNU LGPL v3 open source license
    - [List of quality rules](#rules)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
+- [Bug Fix List](#Bug)
 - [Release Notes](#RN)
 
 <a name="introduction"></a>
@@ -108,13 +109,17 @@ No linking between the objects
 
 - none
 
+<a name="Bug"></a>
+# Bug Fix List
+1. Application specific bug fixed.
+
 <a name="RN"></a>
 # Release Notes
 
 ## Version 1.0.0 Release Notes
 * Initial version
 
-## Version 1.0.1 Release Notes
+## Version 1.0.5 Release Notes
 
 
 
