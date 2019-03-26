@@ -112,6 +112,7 @@ No linking between the objects
 <a name="Bug"></a>
 # Bug Fix List
 1. Application specific bug fixed.
+2. Fixed issue for Added Deleted object during snapshot
 
 <a name="RN"></a>
 # Release Notes
@@ -119,7 +120,7 @@ No linking between the objects
 ## Version 1.0.0 Release Notes
 * Initial version
 
-## Version 1.0.5 Release Notes
+## Version 1.0.6 Release Notes
 
 
 
