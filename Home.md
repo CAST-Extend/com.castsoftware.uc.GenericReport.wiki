@@ -113,6 +113,7 @@ No linking between the objects
 # Bug Fix List
 1. Application specific bug fixed.
 2. Fixed issue for Added Deleted object during snapshot
+3. Fixed issue for wrong file path related to ASDL source file.(Version 1.0.7)
 
 <a name="RN"></a>
 # Release Notes
@@ -120,7 +121,7 @@ No linking between the objects
 ## Version 1.0.0 Release Notes
 * Initial version
 
-## Version 1.0.6 Release Notes
+## Version 1.0.7 Release Notes
 
 
 
