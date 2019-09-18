@@ -73,12 +73,18 @@ In Generic Report extension .html extension file(application Specific) also anal
  * Open the CMS and select Universal under Technology tab as highlighted in image. 
 
 
+![TechnologyTab](https://user-images.githubusercontent.com/29142794/65125424-f5d2a500-da12-11e9-9a14-051bda299c23.jpg)
+
  * Select Universal from technology, under Universal select Platform Setting tab. Here you can find the GenericReportExtn extension if installed using server manager select GenericReportExtn and double click.
 
 ![Universal](https://user-images.githubusercontent.com/29142794/65124469-793fc680-da12-11e9-974b-c353596053ea.JPG)
 
- * Double click on GenericReport extn which is highlighted in the image, new window will open in CMS. Now remove the .html from "Extension" section of that application for which Generic Report extension used and save it.
-       
+ * Double click on GenericReport extn which is highlighted in the image, new window will open in CMS. 
+![GenericRpt](https://user-images.githubusercontent.com/29142794/65125499-14d13700-da13-11e9-88d9-f3269708e5d6.JPG)
+
+ * Now remove the .html from "Extension" section for Generic Report extension and save it.
+ 
+![Edit](https://user-images.githubusercontent.com/29142794/65125520-1ef33580-da13-11e9-9430-bc5b17cb143d.JPG)
 
 <a name="Analysis"></a>
 ## Analysis processing
