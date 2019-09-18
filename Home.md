@@ -69,7 +69,13 @@ No other configuration is required.
 
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
-none.        
+In Generic Report extension .html extension file(application Specific) also analysed and the same is analyzed by HTML5 Analyzer as well and here is the conflict. To resolve the conflict these are the steps.
+ * Open the CMS and select Universal under Technology tab as highlighted in image. 
+
+ * Select Universal from technology, under Universal select Platform Setting tab. Here you can find the GenericReportExtn extension if installed using server manager select GenericReportExtn and double click.
+
+ * Double click on GenericReport extn which is highlighted in the image, new window will open in CMS. Now remove the .html from "Extension" section of that application for which Generic Report extension used and save it.
+       
 
 <a name="Analysis"></a>
 ## Analysis processing
