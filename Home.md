@@ -129,6 +129,10 @@ No linking between the objects
 1. Application specific bug fixed.
 2. Fixed issue for Added Deleted object during snapshot
 3. Wrong file path issue related to ASDL source file.
+4. Version 1.0.6 having one bug, which taking wrong file path for ASDL type file.
+   This version(1.0.7) released with fix.
+5. Version 1.0.7 having issue with html files and trying to analyse the Shell file also which is wrong.
+   This version(1.0.8) released with fix.
 
 <a name="RN"></a>
 # Release Notes
@@ -136,8 +140,8 @@ No linking between the objects
 ## Version 1.0.0 Release Notes
 * Initial version
 
-## Version 1.0.7 Release Notes
-  Version 1.0.6 having one bug, which taking wrong file path for ASDL type file.
+## Version 1.0.8 Release Notes
+  Version 1.0.7 having one bug, which trying to analyse the Shell file.
   This version released with fix. 
 
 
