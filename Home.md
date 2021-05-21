@@ -1,5 +1,6 @@
 Welcome to the com.castsoftware.uc.GenericReport wiki!
 
+
 Prerequisite:
 
 - Generic report extension will create the Generic object only which is based on the filename.
@@ -32,6 +33,7 @@ The extension is published under GNU LGPL v3 open source license
 This extension will create the Generic object only which is based on the filename.    
 This trick is used for Function Point count use case in specific cases.    
 
+
 <a name="situation"></a>
 # In what situation should you install this extension?
 When your application contains source code with any of following file extensions:    
@@ -39,6 +41,7 @@ When your application contains source code with any of following file extensions
 .wid, .rptconfig, .rptdesign, .txt, .csv(application specific),    
 .asl and .rdl        
 
+This extension is compatible with AIP Console.
 
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
