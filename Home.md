@@ -50,10 +50,9 @@ This extension is compatible with AIP versions 8.2.3 and above.
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
 
-| CAST AIP release       | CSS2 and 3 | Oracle | Microsoft |
+| CAST AIP release       | CSS3 | CSS4| PG On Linux|
 | -----------------------|:----:|:------:|:--------: |
-| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |   
-
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)    | 
 
 <a name="Configuration"></a>
 # Configuration instructions
@@ -144,7 +143,8 @@ No linking between the objects
   Version 1.0.7 having one bug, which trying to analyse the Shell file.
   This version released with fix. 
 
-
+## Version 1.0.9 Release Notes
+Updated metamodel encoding
 
 
 
